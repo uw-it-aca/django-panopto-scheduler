@@ -33,8 +33,8 @@ dependencies = [
     "uw-django-saml2~=1.8",
     "django-supporttools~=3.6",
     "uw-restclients-django-utils~=2.3",
-    "lxml<5",
-    "xmlsec==1.3.13",
+    "lxml<5,!=4.7.0",
+    "xmlsec>=1.3.9",
     "psycopg[c]",
 ]
 
