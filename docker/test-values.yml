@@ -8,6 +8,15 @@ gateway:
     - test.panopto-app.uw.edu
   requestTimeouts:
     backEnd: 90s
+proxyServer:
+  enabled: true
+  locations: |
+    location /static/ {
+      alias /static/;
+      expires 30d;
+      add_header Cache-Control "public, immutable";
+      access_log off;
+    }
 resources:
   limits:
     cpu: 500m
